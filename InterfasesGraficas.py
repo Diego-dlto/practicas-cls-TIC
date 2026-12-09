@@ -6,7 +6,7 @@ def abrir_ventana():
     edad = entrada_edad.get()
     nueva=Toplevel(ventana)
     nueva.title("Saludo")
-    nueva.geometry("250x520")
+    nueva.geometry("250x120")
     mensage=f"hola{nombre}, tienes{edad} años"
     tk.Label(nueva, text=mensage).pack(pady=30)
 
